@@ -1,14 +1,14 @@
-# mesh-five-second-rule
+# mesh-speed-type
 
-[![pages](https://img.shields.io/badge/live-baditaflorin.github.io%2Fmesh-five-second-rule-ea580c)](https://baditaflorin.github.io/mesh-five-second-rule/)
-[![version](https://img.shields.io/badge/version-0.1.0-blue)](https://github.com/baditaflorin/mesh-five-second-rule/blob/main/package.json)
+[![pages](https://img.shields.io/badge/live-baditaflorin.github.io%2Fmesh-speed-type-38bdf8)](https://baditaflorin.github.io/mesh-speed-type/)
+[![version](https://img.shields.io/badge/version-0.1.0-blue)](https://github.com/baditaflorin/mesh-speed-type/blob/main/package.json)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
-> A fast, peer-to-peer answer game where every voice gets five seconds.
+> A shared, peer-to-peer typing sprint with a live WPM leaderboard.
 
-**Live → https://baditaflorin.github.io/mesh-five-second-rule/**
+**Live → https://baditaflorin.github.io/mesh-speed-type/**
 
-**Source → https://github.com/baditaflorin/mesh-five-second-rule**
+**Source → https://github.com/baditaflorin/mesh-speed-type**
 
 **Tip the dev (buy a coffee) → https://www.paypal.com/paypalme/florinbadita**
 
@@ -29,12 +29,11 @@ A **rootless-computing** peer-to-peer browser app. No backend of its own beyond 
 ## How to play
 
 1. Open the same room on two or more devices and set a display name.
-2. The shared roster and mesh clock select a player and prompt every five seconds.
-3. The active player says three answers out loud, then marks the round complete.
-4. Everyone else can send a small cheer. The prompt and turn advance automatically.
+2. Anyone starts the race. The sentence appears on every screen at the same time, a new one for each race.
+3. Copy it exactly. Your time stops when the last letter is right.
+4. The others go on: everybody can finish, also after the 30 seconds, and gets a time on the leaderboard.
 
-Turns, prompt selection, completion marks, and reactions are derived or stored
-in the room's Yjs document. There is no game server and no room owner.
+The start, the sentence and the times are stored in the room's Yjs document. There is no game server and no room owner.
 
 Read the principles → **https://baditaflorin.github.io/rootless-computing/principles.html**
 
@@ -46,8 +45,8 @@ For local hacking:
 
 ```bash
 git clone https://github.com/baditaflorin/mesh-common
-git clone https://github.com/baditaflorin/mesh-five-second-rule
-cd mesh-five-second-rule
+git clone https://github.com/baditaflorin/mesh-speed-type
+cd mesh-speed-type
 npm install
 npm run dev
 ```
@@ -66,10 +65,10 @@ npm run dev
 
 The settings drawer lets the user override signaling and TURN endpoints. localStorage keys:
 
-- `mesh-five-second-rule:signalingUrl`
-- `mesh-five-second-rule:turnTokenUrl`
-- `mesh-five-second-rule:iceServers`
-- `mesh-five-second-rule:room`
+- `mesh-speed-type:signalingUrl`
+- `mesh-speed-type:turnTokenUrl`
+- `mesh-speed-type:iceServers`
+- `mesh-speed-type:room`
 
 If endpoints are blank or unreachable, the app falls back to STUN-only.
 
